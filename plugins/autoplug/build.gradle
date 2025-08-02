@@ -1,0 +1,13 @@
+plugins {
+    id 'groovy'
+    id 'java-gradle-plugin'
+}
+
+gradlePlugin {
+    plugins {
+        autoplug {
+            id = 'com.github.playernguyen.foundation.plugin.autoplug'
+            implementationClass = 'com.github.playernguyen.foundation.plugin.autoplug.AutoPlugPlugin'
+        }
+    }
+}

@@ -1,0 +1,13 @@
+plugins {
+    id 'groovy'
+    id 'java-gradle-plugin'
+}
+
+gradlePlugin {
+    plugins {
+        lombok {
+            id = 'com.github.playernguyen.foundation.plugin.lombok'
+            implementationClass = 'com.github.playernguyen.foundation.plugin.lombok.LombokPlugin'
+        }
+    }
+}

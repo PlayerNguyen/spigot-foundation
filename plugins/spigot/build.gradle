@@ -1,0 +1,13 @@
+plugins {
+    id 'groovy'
+    id 'java-gradle-plugin'
+}
+
+gradlePlugin {
+    plugins {
+        spigot {
+            id = 'com.github.playernguyen.foundation.plugin.spigot'
+            implementationClass = 'com.github.playernguyen.foundation.plugin.spigot.SpigotExtensionPlugin'
+        }
+    }
+}

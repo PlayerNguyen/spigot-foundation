@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="GradleMigrationSettings" migrationVersion="1" />
+  <component name="GradleSettings">
+    <option name="linkedExternalProjectsSettings">
+      <GradleProjectSettings>
+        <compositeConfiguration>
+          <compositeBuild compositeDefinitionSource="SCRIPT">
+            <builds>
+              <build path="$PROJECT_DIR$/plugins/autoplug" name="autoplug">
+                <projects>
+                  <project path="$PROJECT_DIR$/plugins/autoplug" />
+                </projects>
+              </build>
+              <build path="$PROJECT_DIR$/plugins/lombok" name="lombok">
+                <projects>
+                  <project path="$PROJECT_DIR$/plugins/lombok" />
+                </projects>
+              </build>
+              <build path="$PROJECT_DIR$/plugins/spigot" name="spigot">
+                <projects>
+                  <project path="$PROJECT_DIR$/plugins/spigot" />
+                </projects>
+              </build>
+            </builds>
+          </compositeBuild>
+        </compositeConfiguration>
+        <option name="externalProjectPath" value="$PROJECT_DIR$" />
+        <option name="gradleHome" value="" />
+        <option name="modules">
+          <set>
+            <option value="$PROJECT_DIR$" />
+            <option value="$PROJECT_DIR$/essentials" />
+            <option value="$PROJECT_DIR$/essentials/build" />
+            <option value="$PROJECT_DIR$/essentials/db-core" />
+            <option value="$PROJECT_DIR$/essentials/integration" />
+            <option value="$PROJECT_DIR$/essentials/test-common" />
+            <option value="$PROJECT_DIR$/plugins/autoplug" />
+            <option value="$PROJECT_DIR$/plugins/lombok" />
+            <option value="$PROJECT_DIR$/plugins/spigot" />
+          </set>
+        </option>
+      </GradleProjectSettings>
+    </option>
+  </component>
+</project>

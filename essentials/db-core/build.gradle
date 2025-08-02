@@ -1,0 +1,16 @@
+plugins {
+    id 'com.github.playernguyen.foundation.plugin.spigot'
+    id 'com.github.playernguyen.foundation.plugin.lombok'
+}
+
+dependencies {
+    api 'com.zaxxer:HikariCP:5.1.0'
+
+    implementation 'org.xerial:sqlite-jdbc:3.44.1.0'
+    implementation 'mysql:mysql-connector-java:8.0.33'
+    testImplementation 'com.github.playernguyen.foundation:test-common:1.0.0-local'
+}
+
+spigot {
+    configurateTypes = ['yaml', 'hocon']
+}

@@ -1,0 +1,13 @@
+plugins {
+    id 'com.github.playernguyen.foundation.plugin.spigot'
+    id 'com.github.playernguyen.foundation.plugin.lombok'
+}
+
+dependencies {
+    api 'org.testcontainers:testcontainers:1.21.3'
+    api 'org.testcontainers:postgresql:1.21.3'
+    api 'org.testcontainers:mysql:1.21.3'
+
+    api 'org.apache.commons:commons-compress:1.27.1'
+    api 'org.apache.commons:commons-lang3:3.18.0'
+}

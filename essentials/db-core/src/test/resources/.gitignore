@@ -1,0 +1,4 @@
+
+# Ingore the database test output
+# only for testing runtime
+*.sqlite

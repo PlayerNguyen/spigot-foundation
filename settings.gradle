@@ -1,0 +1,19 @@
+pluginManagement {
+    def pluginDirs = ["autoplug", "spigot", "lombok"]
+
+    pluginDirs.each { name ->
+        includeBuild("plugins/$name")
+    }
+}
+
+plugins {
+    id "com.github.playernguyen.foundation.plugin.autoplug"
+}
+
+rootProject.name = 'foundation'
+
+autoPlug {
+    inclusion = [
+            "essentials"
+    ]
+}
