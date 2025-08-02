@@ -1,8 +1,6 @@
 package com.github.playernguyen.foundation.essentials.db.config;
 
-import lombok.Builder;
 import lombok.Getter;
-import lombok.NoArgsConstructor;
 import lombok.Setter;
 import org.spongepowered.configurate.objectmapping.ConfigSerializable;
 
